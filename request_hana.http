@@ -1,0 +1,110 @@
+### Create a Department
+POST https://62958161trial-dev-college-srv.cfapps.us10-001.hana.ondemand.com/odata/v4/AdminService/Department
+Content-Type: application/json
+
+{
+    "name":"Information Technology",
+    "student":[
+        {
+            "name":"Student1",
+            "email":"student1@gmail.com",
+            "age":20,
+            "gender":"Male",
+            "address":"BLR"
+        },
+        {
+            "name":"Student2",
+            "email":"student2@gmail.com",
+            "age":22,
+            "gender":"Male",
+            "address":"VIZ"
+        },
+        {
+            "name":"Student3",
+            "email":"student3@gmail.com",
+            "age":21,
+            "gender":"Female",
+            "address":"HYD"
+        }
+    ]
+}
+
+### Create a Department
+POST https://62958161trial-dev-college-srv.cfapps.us10-001.hana.ondemand.com/odata/v4/AdminService/Department
+Content-Type: application/json
+
+{
+    "name":"Computer Science",
+    "student":[
+        {
+            "name":"Student4",
+            "email":"student4@gmail.com",
+            "age":20,
+            "gender":"Male",
+            "address":"CHN"
+        },
+        {
+            "name":"Student5",
+            "email":"student5@gmail.com",
+            "age":19,
+            "gender":"Female",
+            "address":"MUM"
+        }
+    ]
+}
+
+### Create a Department
+POST https://62958161trial-dev-college-srv.cfapps.us10-001.hana.ondemand.com/odata/v4/AdminService/Department
+Content-Type: application/json
+
+{
+    "name":"Civil",
+    "student":[
+        {
+            "name":"Student6",
+            "email":"student6@gmail.com",
+            "age":21,
+            "gender":"Female",
+            "address":"BLR"
+        }
+    ]
+}
+
+### Create a Department
+POST https://62958161trial-dev-college-srv.cfapps.us10-001.hana.ondemand.com/odata/v4/AdminService/Department
+Content-Type: application/json
+
+{
+    "name":"Mechanical"
+}
+
+
+### Get a Department expand with student
+GET https://62958161trial-dev-college-srv.cfapps.us10-001.hana.ondemand.com/odata/v4/AdminService/Department?$expand=student
+
+
+### Update Total entity
+PUT https://62958161trial-dev-college-srv.cfapps.us10-001.hana.ondemand.com/odata/v4/AdminService/Student(ID=914da486-13e7-4ec5-a17a-d6242af9ef55,IsActiveEntity=true)
+Content-Type: application/json
+
+{
+    "ID": "914da486-13e7-4ec5-a17a-d6242af9ef55",
+    "name": "Student2",
+    "email": "student2@gmail.com",
+    "age": 22,
+    "gender": "Female",
+    "address": "VIZ",
+    "department_ID": "6424568c-39a8-490c-9d01-e2a054aa6379"
+}
+
+### Update Only Single Field
+Patch https://62958161trial-dev-college-srv.cfapps.us10-001.hana.ondemand.com/odata/v4/AdminService/Student(ID=914da486-13e7-4ec5-a17a-d6242af9ef55,IsActiveEntity=true)
+Content-Type: application/json
+
+{
+    "address": "HYD"
+}
+
+### Delete a Student
+
+DELETE https://62958161trial-dev-college-srv.cfapps.us10-001.hana.ondemand.com/odata/v4/AdminService/Student(ID=2d756693-8a84-4cad-9f8b-3a4d9f967d63,IsActiveEntity=true)

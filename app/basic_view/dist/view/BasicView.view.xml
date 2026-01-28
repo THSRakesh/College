@@ -1,0 +1,7 @@
+<mvc:View controllerName="basicview.controller.BasicView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <Text id="text1" text="Hello World"/>
+    </Page>
+</mvc:View>

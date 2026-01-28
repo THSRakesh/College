@@ -1,0 +1,86 @@
+### Create a Department
+POST http://localhost:8080/odata/v4/AdminService/Department
+Content-Type: application/json
+
+{
+    "name":"Information Technology",
+    "student":[
+        {
+            "name":"Student1",
+            "email":"student1@gmail.com",
+            "age":20,
+            "gender":"Male",
+            "address":"BLR"
+        },
+        {
+            "name":"Student2",
+            "email":"student2@gmail.com",
+            "age":22,
+            "gender":"Male",
+            "address":"VIZ"
+        },
+        {
+            "name":"Student3",
+            "email":"student3@gmail.com",
+            "age":21,
+            "gender":"Female",
+            "address":"HYD"
+        }
+    ]
+}
+
+### Create a Department
+POST http://localhost:8080/odata/v4/AdminService/Department
+Content-Type: application/json
+
+{
+    "name":"Computer Science",
+    "student":[
+        {
+            "name":"Student4",
+            "email":"student4@gmail.com",
+            "age":20,
+            "gender":"Male",
+            "address":"CHN"
+        },
+        {
+            "name":"Student5",
+            "email":"student5@gmail.com",
+            "age":19,
+            "gender":"Female",
+            "address":"MUM"
+        }
+    ]
+}
+
+### Create a Department
+POST http://localhost:8080/odata/v4/AdminService/Department
+Content-Type: application/json
+
+{
+    "name":"Civil",
+    "student":[
+        {
+            "name":"Student6",
+            "email":"student6@gmail.com",
+            "age":21,
+            "gender":"Female",
+            "address":"BLR"
+        }
+    ]
+}
+
+### Create a Department
+POST http://localhost:8080/odata/v4/AdminService/Department
+Content-Type: application/json
+
+{
+    "name":"Mechanical"
+}
+
+
+### Get a Department
+Get http://localhost:8080/odata/v4/AdminService/Department
+
+### Get a Student
+Get http://localhost:8080/odata/v4/AdminService/Student
